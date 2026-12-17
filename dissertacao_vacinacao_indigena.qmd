@@ -4,7 +4,7 @@ bibliography: referencias.bib
 csl: abnt.csl
 citeproc: true
 number-sections: true
-editor: visual
+editor: source
 fig-cap-location: top
 tbl-cap-location: top
 crossref:
@@ -201,7 +201,7 @@ A síntese das características operacionais dos imunobiológicos incluídos no 
 | Influenza | Infecções respiratórias graves por vírus influenza | População indígena elegível (grupo prioritário) | Dose anual (ou duas doses na primovacinação infantil) | 90% | IBGE (Censo 2022 / estimativas) |
 | COVID-19 | Formas graves, hospitalizações e óbitos por SARS-CoV-2 | População indígena elegível segundo faixas etárias do período | Esquema primário completo e doses atualizadas conforme período | Conforme diretrizes operacionais do PNI | IBGE (Censo 2022 / estimativas) |
 
-: Caracterização operacional dos imunobiológicos selecionados para o estudo (2020 a 2025).
+: Caracterização operacional dos imunobiológicos selecionados para o estudo (2020 a 2025). {#tbl-vacinas}
 
 ### Análise espaço-temporal na epidemiologia e varredura com SaTScan
 
@@ -240,7 +240,7 @@ Considerando o crescimento de 88% na população indígena autodeclarada observa
 | Dimensão espacial | Unidade territorial e contexto indígena | Código IBGE do município, microrregião, UF, grande região e sobreposição com Terras Indígenas | Municipal (5.570 municípios) | Malhas cartográficas do IBGE |
 | Dimensão temporal | Ano de aplicação / referência | Série histórica anual de 2020 a 2025 (com avaliação de desagregação semestral quando viável) | Anual (6 pontos) | SI-PNI / RNDS |
 
-: Fontes de dados e definição operacional das variáveis do estudo.
+: Fontes de dados e definição operacional das variáveis do estudo. {#tbl-variaveis}
 
 ### Tratamento de inconsistências e cálculo das coberturas vacinais
 
@@ -331,7 +331,7 @@ As etapas previstas para o desenvolvimento da dissertação, desde a qualificaç
 | Redação dos capítulos de Resultados, Discussão e Conclusão |  |  | X | X |
 | Revisão final, formatação ABNT e defesa da dissertação |  |  |  | X |
 
-: Cronograma previsto para execução da pesquisa e redação da dissertação.
+: Cronograma previsto para execução da pesquisa e redação da dissertação. {#tbl-cronograma tbl-colwidths="[52,12,12,12,12]"}
 
 # REFERÊNCIAS {.unnumbered}
 
