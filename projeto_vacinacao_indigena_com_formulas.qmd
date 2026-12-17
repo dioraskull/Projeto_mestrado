@@ -1,0 +1,265 @@
+---
+lang: pt-BR
+bibliography: referencias.bib
+csl: abnt.csl
+citeproc: true
+number-sections: true
+editor: visual
+fig-cap-location: top
+crossref:
+  fig-title: "Figura"
+  fig-prefix: "Figura"
+  eq-prefix: "Equação"
+  title-delim: " –"
+format:
+  typst:
+    papersize: a4
+    margin:
+      top: 3cm
+      left: 3cm
+      bottom: 2cm
+      right: 2cm
+    mainfont: "Times New Roman"
+    fontsize: 12pt
+    section-numbering: "1.1.1.1"
+    include-before-body: abnt-setup.typ
+  docx:
+    number-sections: true
+    reference-doc: modelo-abnt.docx
+  html:
+    toc: true
+    number-sections: true
+---
+
+# INTRODUÇÃO
+
+A vacinação constitui uma das intervenções mais custo-efetivas de prevenção primária e promoção da saúde pública, sendo responsável por evitar milhões de adoecimentos, sequelas graves e óbitos por doenças imunopreveníveis ao longo da história [@andre2008]. No Brasil, a estruturação do Sistema Único de Saúde (SUS) e a criação do Programa Nacional de Imunizações (PNI), em 1973, consolidaram políticas públicas universais e gratuitas de imunização que se tornaram referência internacional [@temporao2003]. Por meio de campanhas nacionais, vacinação de rotina e ampliação progressiva do Calendário Nacional de Vacinação, o país alcançou marcos históricos, como a erradicação da poliomielite, a eliminação da transmissão autóctone do sarampo e da rubéola e a redução drástica de agravos como a difteria, o tétano e a coqueluche [@percio2023].
+
+Apesar desse legado exitoso, a sustentabilidade das altas coberturas vacinais tem enfrentado desafios crescentes e heterogêneos no território brasileiro, uma vez que médias nacionais ou estaduais podem encobrir disparidades subnacionais relevantes entre municípios, regiões de saúde e grupos populacionais específicos [@arroyo2020]. A redução das coberturas vacinais não ocorre de maneira uniforme no espaço nem no tempo, sendo ela resultado da interação complexa entre fatores estruturais, operacionais, sociais, culturais e políticos. Inclui-se falhas na vigilância da adesão, dificuldades logísticas, rede de frio, desinformação, crises político-econômicas e mudanças na percepção de risco da população diante de doenças já controladas ou aparentemente eliminadas [@barata2012; @olive2018; @sato2018].
+
+Nesse cenário de queda e heterogeneidade vacinal, os povos indígenas no Brasil ocupam uma posição singular e de vulnerabilidade epidemiológica [@machado_bjid2022]. Segundo o Censo Demográfico de 2022 realizado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), o Brasil possui 203.080.756 habitantes, dos quais 1.693.535 pessoas se autodeclaram indígenas, um crescimento de 88% desta população em relação ao censo de 2010, evidenciando tanto dinâmicas demográficas quanto o fortalecimento da autoidentificação étnico-racial [@brasil2022; @simoni2024]. Historicamente submetidos a processos de colonização, esbulho territorial, marginalização e exclusão social, os povos indígenas enfrentam desigualdades estruturais persistentes que repercutem diretamente sobre seus perfis de morbimortalidade e sobre o acesso oportuno e culturalmente sensível aos serviços de saúde [@santos2025].
+
+Às desigualdades históricas somam-se barreiras geográficas, como grandes distâncias, isolamento fluvial ou terrestre e sazonalidade climática em regiões de difícil acesso, além de barreiras linguísticas, especificidades socioculturais e a coexistência de sistemas próprios indígenas de cuidado e cura [@garnelo2011]. Tais características exigem que as estratégias de imunização e a atenção à saúde indígena sejam planejadas sob a ótica da equidade e do respeito à diversidade étnica, evitando abordagens padronizadas que deixem de alcançar comunidades dispersas, aldeadas ou residentes fora de Terras Indígenas [@barreto2021; @garnelo2011].
+
+A pandemia de COVID-19, iniciada em 2020, agravou de forma contundente esse quadro de fragilidade ao provocar a reorientação de equipes e serviços de saúde, a interrupção ou redução de atividades de rotina e campanhas, a intensificação da circulação de desinformação e o recrudescimento da hesitação vacinal, expondo de maneira aguda as vulnerabilidades das populações indígenas no Brasil [@borges2025; @machado_bjid2022; @santos_domingues2021]. Simultaneamente, o período de 2020 a 2025 coincide com uma profunda transformação na vigilância das imunizações no país, marcada pela transição de registros baseados em doses aplicadas agregadas para o acompanhamento nominal centrado no indivíduo na Rede Nacional de Dados em Saúde (RNDS) e pela atualização das regras de negócio e esquemas vacinais pelo Ministério da Saúde [@brasil2023; @brasil2024; @brasil2025].
+
+Para compreender como esses processos se manifestam e se transformam no território, a abordagem epidemiológica do espaço assume papel central, pois, na saúde coletiva, o espaço geográfico não se reduz a um suporte físico neutro, constituindo um produto social e um determinante ativo que condiciona a exposição a agentes infecciosos, a distribuição de populações vulneráveis, a organização da rede assistencial e a efetividade das ações de vigilância [@czeresnia2000]. Ao integrar as dimensões geográfica e cronológica dos eventos em saúde, a análise espaço-temporal permite identificar padrões de não aleatoriedade, detectar aglomerados críticos e acompanhar a evolução de taxas ao longo dos anos, fornecendo subsídios concretos para o planejamento sanitário [@auchincloss2012].
+
+A justificativa para essa investigação reside na necessidade de preservar os avanços acumulados pelo Programa Nacional de Imunizações (PNI) e prevenir a reemergência ou expansão de doenças imunopreveníveis. A redução das coberturas vacinais pode favorecer o acúmulo e a concentração territorial de indivíduos suscetíveis, comprometendo a proteção coletiva e aumentando o risco de ocorrência de surtos, especialmente em populações com menor acesso aos serviços de imunização [@percio2023]. Entre os povos indígenas, a queda vacinal assume contornos ainda mais críticos devido ao histórico impacto demográfico e sanitário das doenças infecciosas e respiratórias sobre essas comunidades e às barreiras persistentes de acesso oportuno à atenção primária e especializada [@santos2025].
+
+Além disso, o recorte de 2020 a 2025 permite examinar tanto os efeitos agudos da emergência sanitária da COVID-19 quanto a dinâmica subsequente de recomposição das coberturas em meio às mudanças normativas nos sistemas de registro [@brasil2025; @santos_domingues2021]. Metodologicamente, o delineamento ecológico municipal baseado na estatística de varredura espaço-temporal supera limitações de médias agregadas ao delimitar aglomerados estatisticamente significativos de baixa cobertura sem depender de hipóteses prévias sobre sua localização, oferecendo subsídios diretos para que a gestão do SUS e do PNI direcione recursos e estratégias culturalmente adequadas às áreas mais vulneráveis [@auchincloss2012; @kulldorff2005].
+
+Diante do exposto, este estudo tem como objetivo geral analisar os padrões espaço-temporais da cobertura vacinal entre os povos indígenas no Brasil no período de 2020 a 2025, com ênfase na detecção de aglomerados de baixa cobertura para as vacinas BCG, poliomielite, tríplice viral, influenza e COVID-19.
+
+Para alcançar esse propósito, estabelecem-se como objetivos: Mapear a distribuição espacial e temporal da cobertura vacinal entre a população indígena por município, microrregião e unidade federativa para BCG, poliomielite, tríplice viral, influenza e COVID-19 no período de 2020 a 2025; Identificar clusters espaciais e espaço-temporais estatisticamente significativos de baixa cobertura vacinal e potenciais áreas de risco por meio da análise de varredura (SaTScan) e técnicas complementares de análise espacial; Avaliar as tendências e variações da cobertura vacinal indígena considerando a dimensão temporal, a dinâmica de pontos de inflexão e variações anuais e a inserção territorial dentro e fora de Terras Indígenas e investigar as associações entre os padrões de cobertura vacinal indígena e determinantes sociais e territoriais, tais como acesso a serviços de saúde, densidade populacional indígena e indicadores socioeconômicos.
+
+# DESENVOLVIMENTO
+
+## FUNDAMENTAÇÃO TEÓRICA
+
+### Contextualização histórica da imunização e povos indígenas no Brasil
+
+A história da imunização no Brasil insere-se em um percurso mais amplo de construção das políticas de saúde pública, marcado por avanços técnico-científicos, tensões sociais e disputas sobre o papel do Estado na proteção coletiva [@hochman2011]. Desde os primórdios da aplicação de práticas imunizantes, como a variolização e a vacinação contra a varíola no século XIX e início do século XX, a consolidação de uma cultura de imunização exigiu não apenas o desenvolvimento de imunobiológicos e campanhas sanitárias, mas também a superação de resistências e a aproximação entre as ações de saúde e o cotidiano da população [@riedel2005; @tada2021].
+
+Com a criação do PNI em 1973 e a posterior instituição do SUS pela Constituição Federal de 1988, a vacinação consolidou-se como política pública universal, gratuita e descentralizada [@temporao2003]. O PNI estruturou-se como um sistema nacional articulado entre União, estados e municípios, responsável por padronizar calendários, organizar a rede de frio, capacitar equipes e monitorar coberturas vacinais em escala continental [@percio2023; @santos_domingues2021].
+
+Sob a perspectiva dos povos indígenas, contudo, a trajetória da saúde pública evidencia um histórico de assimetrias e violações de direitos [@brito2024; @ricarte2021]. Durante séculos a ocupação de territórios e as políticas estatais marcadas pela assimilação ou pela invisibilidade expuseram essas populações a epidemias de doenças infecciosas e a condições precárias de assistência, de modo que, mesmo após avanços institucionais, a efetivação da imunização equitativa permanece desafiada por barreiras geográficas, socioculturais e linguísticas [@garnelo2011; @santos2025].
+
+### Imunobiológicos e estratégias de imunização
+
+No âmbito da saúde pública e do Programa Nacional de Imunizações (PNI), os imunobiológicos compreendem produtos de origem biológica utilizados na prevenção e no tratamento de condições de saúde por meio de mecanismos imunológicos, destacando-se as vacinas, as imunoglobulinas e os soros hiperimunes [@brasil2023; @buss2005]. As vacinas constituem o principal instrumento de imunização ativa, estimulando o organismo a desenvolver uma resposta imune específica e memória imunológica frente a antígenos de agentes infecciosos. Dessa forma, conferem proteção individual e, quando alcançados níveis adequados de cobertura vacinal, podem contribuir para a redução da transmissão de agentes infecciosos e para o estabelecimento da imunidade coletiva [@mistry2022].
+
+A efetividade de um programa de imunização depende de uma cadeia operacional contínua que envolve a disponibilidade de imunobiológicos, a manutenção adequada da rede de frio, a capacitação das equipes, o registro das doses aplicadas e o acompanhamento contínuo das coberturas vacinais [@domingues2019; @qadeer2026]. Soma-se a isso a necessidade de comunicação em saúde, transparente e culturalmente adequada, para sustentar a confiança das comunidades e mitigar a hesitação vacinal [@ferreira2018; @garnelo2011].
+
+### Programa Nacional de Imunizações, sistemas de informação e atualizações metodológicas
+
+O PNI estabelece as diretrizes nacionais de vacinação, definindo esquemas vacinais, faixas etárias, grupos prioritários e metas de cobertura no Calendário Nacional de Vacinação [@domingues2019]. O monitoramento dessas metas apoia-se historicamente em sistemas de informação em saúde geridos no âmbito do SUS e disponibilizados pelo DATASUS, como o Sistema de Informações do Programa Nacional de Imunizações (SI-PNI), articulados a bases populacionais e epidemiológicas do IBGE, do Sistema de Informações sobre Nascidos Vivos (SINASC) e do Sistema de Informação de Agravos de Notificação (SINAN).
+
+### Imunobiológicos de interesse no estudo
+
+A seleção das cinco vacinas contempladas nesta pesquisa, BCG, poliomielite, tríplice viral, influenza e COVID-19, reflete a convergência entre relevância epidemiológica para os povos indígenas, vulnerabilidade a surtos ou formas graves, importância como indicadores programáticos do PNI e disponibilidade de registros oficiais entre 2020 e 2025 [@arroyo2020; @machado_bjid2022]:
+
+**BCG:** Vacina destinada à prevenção das formas graves da tuberculose na infância, especialmente a tuberculose meníngea e a tuberculose miliar, administrada preferencialmente ao nascimento ou o mais precocemente possível, em dose única, constituindo indicador essencial da oportunidade da imunização neonatal em populações vulneráveis [@barreto2006; @trunz2006].
+
+**Poliomielite:** A imunização contra a poliomielite visa sustentar a erradicação do poliovírus selvagem e prevenir a paralisia flácida aguda e sequelas motoras irreversíveis na infância, exigindo o cumprimento do esquema primário e dos reforços preconizados para evitar bolsões de suscetíveis e risco de reintrodução viral [@bandyopadhyay2015].
+
+**Tríplice Viral:** Vacina combinada contra sarampo, caxumba e rubéola, indispensável para manter a eliminação do sarampo e da rubéola e prevenir surtos de rápida disseminação em comunidades suscetíveis, sendo altamente sensível a falhas de cobertura e acesso [@medeiros2020].
+
+**Influenza:** A vacinação contra a influenza sazonal integra a prevenção de infecções respiratórias agudas graves, hospitalizações e óbitos, com atenção prioritária a crianças, gestantes, idosos e povos indígenas, grupos nos quais os agravos respiratórios apresentam elevada carga de morbimortalidade [@betts2023; @holanda2022].
+
+**COVID-19:** A inclusão da vacinação contra a COVID-19 permite examinar a resposta programática e as desigualdades territoriais diante de uma emergência sanitária de forte impacto sobre os povos indígenas, considerando as atualizações de esquemas primários, doses de reforço e formulações bivalentes ou atualizadas ao longo do período [@machado_lancet2022].
+
+### Análise espaço-temporal na epidemiologia e varredura com SaTScan
+
+Na epidemiologia, a tríade *pessoa, tempo e lugar* orienta a investigação da distribuição e dos determinantes dos eventos relacionados à saúde [@czeresnia2000]. Enquanto análises puramente temporais avaliam a evolução de indicadores ao longo dos anos e análises puramente espaciais descrevem padrões geográficos estáticos, a análise espaço-temporal integra ambas as dimensões para examinar fenômenos dinâmicos cuja expressão varia simultaneamente no território e no tempo [@auchincloss2012; @werneck1997].
+
+Conceitualmente, a agregação espaço-temporal corresponde à ocorrência não aleatória de eventos em que episódios próximos no tempo tendem a concentrar-se também próximos no espaço, em magnitude superior ao esperado sob distribuição aleatória [@werneck1997]. Aplicada à cobertura vacinal, essa abordagem permite identificar não apenas onde se situam os déficits de imunização, mas também em quais períodos esses déficits se intensificam, evidenciando áreas de vulnerabilidade [@lieu2015].
+
+Entre os métodos disponíveis para detectar e caracterizar aglomerados geográficos ao longo do tempo destaca-se a estatística de varredura espaço-temporal de Kulldorff, operacionalizada no software SaTScan [@kulldorff2005]. Diferentemente de indicadores globais que resumem a autocorrelação em um único coeficiente para toda a área estudada, a varredura utiliza janelas cilíndricas móveis que percorrem o espaço e o tempo para testar a hipótese nula de aleatoriedade frente à hipótese alternativa de existência de um aglomerado com risco ou taxa significativamente distinta dentro da janela em comparação ao exterior [@kulldorff1997; @kulldorff2001].
+
+O emprego do modelo discreto de Poisson na escala temporal anual permite contrastar casos observados com o esperado segundo a população em risco, avaliando a significância estatística por simulações de Monte Carlo e orientando a calibração da janela espacial com apoio do índice de Gini [@han2016; @kulldorff1997]. A articulação dessa técnica com indicadores exploratórios espaciais (como o índice de Moran e a suavização empírica bayesiana para mitigar a instabilidade de taxas em pequenas populações) e com análises de séries temporais, amplia a precisão do diagnóstico territorial [@anselin1995].
+
+## PERCURSO METODOLÓGICO
+
+### Tipo de estudo
+
+Trata-se de um estudo epidemiológico observacional, retrospectivo e de abordagem ecológica, com delineamento espaço-temporal, fundamentado em dados secundários oficiais referentes ao período de 2020 a 2025. Estudos ecológicos são indicados para avaliar como contextos territoriais, características populacionais e determinantes sociais se relacionam com indicadores coletivos de saúde, em diferentes áreas e intervalos temporais [@morgenstern1995].
+
+### Área e unidades de análise
+
+A área de estudo abrange todo o território brasileiro, composto por 26 unidades federativas e o Distrito Federal, distribuídos em 5.570 municípios [@brasil2022], agrupados nas cinco Grandes Regiões geográficas (@fig-area-estudo). Adota-se o município como unidade espacial primária de análise por corresponder à menor esfera político-administrativa com gestão direta das ações de imunização na atenção primária e por possibilitar a identificação de aglomerados locais que costumam ficar mascarados em agregações estaduais ou macrorregionais [@moura2024]. Quando pertinente à interpretação epidemiológica, os indicadores municipais também serão sintetizados por microrregiões, unidades federativas e pela distinção entre áreas inseridas ou não em Terras Indígenas, acompanhando o reconhecimento censitário recente da presença indígena dos municípios do país.
+
+![Divisão político-administrativa da área de estudo segundo Grandes Regiões e Unidades da Federação do Brasil.](figuras/mapa_area_estudo.png){#fig-area-estudo width="78%" fig-align="center"}
+
+```{=typst}
+#align(center, block(above: 0pt, below: 1.2em, text(size: 10pt)[Fonte: Elaborado pelo autor no software R a partir da malha cartográfica Natural Earth / IBGE (2025).]))
+```
+::: {.content-visible unless-format="typst"}
+*Fonte: Elaborado pelo autor no software R a partir da malha cartográfica Natural Earth / IBGE (2025).*
+:::
+
+### População de estudo e critérios de inclusão
+
+A população de estudo compreende os indivíduos indígenas residentes no Brasil entre 2020 e 2025, contemplados nas faixas etárias e grupos prioritários elegíveis para cada imunobiológico avaliado segundo o Calendário Nacional de Vacinação vigente. Na base de registros nominais de vacinação, a identificação da população indígena adotará critério duplo de inclusão baseado nas informações oficiais do SUS: a autodeclaração de raça/cor indígena (conforme classificação do IBGE) e o registro de etnia indígena específica (campo próprio do subsistema de saúde indígena integrado à RNDS), considerando-se elegível o indivíduo com preenchimento válido em pelo menos um desses critérios, observadas a elegibilidade etária e a validade cronológica das doses [@brasil2026].
+
+### Fontes de dados
+
+O estudo utiliza exclusivamente bases secundárias oficiais de domínio público mantidas pelo Ministério da Saúde e pelo IBGE. Os registros nominais e agregados de vacinação serão obtidos no SI-PNI e na Rede Nacional de Dados em Saúde (RNDS), via DATASUS. Os denominadores populacionais e as malhas cartográficas de municípios e Terras Indígenas provêm do Censo Demográfico de 2022 e das estimativas do IBGE, complementados pelo Sistema de Informações sobre Nascidos Vivos (SINASC) nas faixas etárias infantis definidas pelas normas vigentes, garantindo coerência entre numeradores administrativos e denominadores demográficos [@brasil2022].
+
+### Tratamento de inconsistências e cálculo das coberturas vacinais
+
+Seguindo a metodologia nominal centrada no indivíduo adotada pelo Ministério da Saúde, os registros vacinais passarão por depuração prévia para evitar distorções causadas por duplicidades e alterações retroativas nos sistemas informatizados. Inicialmente, serão descartados os registros invalidados, substituídos ou excluídos na RNDS, seguindo-se a ordenação cronológica das doses por indivíduo e imunobiológico para eliminar aplicações registradas abaixo do intervalo mínimo normatizado para cada vacina e faixa etária. Na sequência, o histórico válido de cada pessoa será confrontado com o esquema completo exigido ao longo do período, incorporando reforços e formulações atualizadas contra a COVID-19. A cobertura vacinal das vacinas em estudo será calculada de forma independente pela razão entre o número de indígenas residentes com esquema completo e a população indígena elegível no mesmo recorte espacial e temporal [@brasil2025], conforme a @eq-cv:
+
+$$
+CV_{i,v,t} = \left( \frac{V_{i,v,t}}{P_{i,v,t}} \right) \times 100
+$$ {#eq-cv}
+
+em que $CV_{i,v,t}$ representa a cobertura vacinal percentual do imunobiológico $v$ no município $i$ e ano $t$, $V_{i,v,t}$ corresponde ao número de indivíduos indígenas residentes no município $i$ com esquema completo válido para a vacina $v$ no ano $t$, e $P_{i,v,t}$ denota a população-alvo indígena elegível no respectivo município e período.
+
+### Plano de análise espaço-temporal e estatística
+
+#### Análise descritiva e cálculo de indicadores
+
+Na etapa descritiva, as coberturas vacinais indígenas anuais e consolidadas de 2020 a 2025 serão caracterizadas para cada imunobiológico por meio de medidas de tendência central e dispersão (média, mediana, desvio-padrão, valores mínimos e máximos), acompanhadas da proporção de municípios que atingiram as metas preconizadas pelo PNI [@ferreira2018], expressa como indicador de homogeneidade municipal ($HM_{v,t}$) na @eq-homogeneidade:
+
+$$
+HM_{v,t} = \left( \frac{1}{N_t} \sum_{i=1}^{N_t} I\left(CV_{i,v,t} \geq M_v\right) \right) \times 100
+$$ {#eq-homogeneidade}
+
+em que $N_t$ é o total de municípios com população indígena elegível no ano $t$, $M_v$ representa a meta percentual preconizada pelo PNI para a vacina $v$ e $I(\cdot)$ é a função indicadora que assume valor $1$ quando a meta é alcançada e $0$ caso contrário. A distribuição desses indicadores será comparada entre grandes regiões, unidades federativas e contextos territoriais dentro e fora de Terras Indígenas, oferecendo um panorama inicial da homogeneidade vacinal e dos bolsões de baixa cobertura no país [@arroyo2020].
+
+#### Análise de varredura espaço-temporal (SaTScan)
+
+A detecção e a caracterização de aglomerados estatisticamente significativos de baixa cobertura vacinal serão realizadas pela estatística de varredura espacial e espaço-temporal de Kulldorff, operacionalizada no software SaTScan [@kulldorff1997]. Emprega-se o modelo discreto de Poisson em resolução espacial municipal e escala temporal anual, contrastando o contingente observado de indivíduos vacinados, ou de forma complementar de não vacinados, com o valor esperado sob a hipótese nula de distribuição homogênea segundo a população indígena sob risco [@moura2024].
+
+Sob a hipótese nula ($H_0$) de risco espacial e temporalmente constante, o número esperado de eventos $\mu(Z)$ no interior de uma janela cilíndrica candidata $Z$ é obtido pela @eq-esperado:
+
+$$
+\mu(Z) = P_Z \cdot \frac{C}{P}
+$$ {#eq-esperado}
+
+em que $P_Z$ corresponde à população indígena elegível contida na janela $Z$, $C$ é o total de eventos observados em todo o território nacional no período e $P$ representa a população indígena elegível total.
+
+A identificação do aglomerado mais verossímil baseia-se na maximização da Razão de Verossimilhança Logarítmica (*Log-Likelihood Ratio* — $\text{LLR}$), definida para a varredura de baixa cobertura (quando $c_Z$ contabiliza indivíduos vacinados, isto é, $c_Z < \mu(Z)$) conforme a @eq-llr:
+
+$$
+\text{LLR}(Z) = \left[ c_Z \ln\left( \frac{c_Z}{\mu(Z)} \right) + (C - c_Z) \ln\left( \frac{C - c_Z}{C - \mu(Z)} \right) \right] \cdot I\left( c_Z < \mu(Z) \right)
+$$ {#eq-llr}
+
+na qual $c_Z$ é o número observado de vacinados dentro da janela $Z$ e $I(c_Z < \mu(Z))$ é a função indicadora que restringe a busca aos aglomerados com déficit de cobertura vacinal (de forma equivalente, contabilizando-se não vacinados, adota-se $I(c_Z > \mu(Z))$). A magnitude da desigualdade associada a cada aglomerado $Z$ é expressa pelo Risco Relativo ($RR_Z$), dado pela @eq-rr:
+
+$$
+RR_Z = \frac{c_Z / P_Z}{(C - c_Z) / (P - P_Z)}
+$$ {#eq-rr}
+
+Para evitar a formação de aglomerados excessivamente extensos que diluem a utilidade operacional dos achados, o tamanho máximo da janela espacial não será fixado de maneira arbitrária. Após uma rodada exploratória com o limite convencional de até 50% da população em risco, a definição da janela ótima apoiar-se-á no coeficiente de Gini ($G$), priorizando a partição de aglomerados não sobrepostos que maximiza a área entre a curva de Lorenz e a linha de equidade [@han2016; @han_drake2016], conforme a @eq-gini:
+
+$$
+G = \sum_{k=1}^{K+1} \left( x_k y_{k-1} - x_{k-1} y_k \right)
+$$ {#eq-gini}
+
+em que $(x_k, y_k)$ representam as proporções acumuladas de eventos esperados e observados ao longo dos $K$ aglomerados significativos ordenados pelo risco relativo, com $(x_0, y_0) = (0, 0)$ e $(x_{K+1}, y_{K+1}) = (1, 1)$. A @fig-clusters-satscan ilustra esquematicamente a representação cartográfica das janelas espaciais de detecção de aglomerados de baixa cobertura vacinal sobre o território nacional.
+
+![Representação ilustrativa da detecção de aglomerados espaciais de baixa cobertura vacinal pela estatística de varredura (SaTScan).](figuras/mapa_clusters_satscan.png){#fig-clusters-satscan width="78%" fig-align="center"}
+
+```{=typst}
+#align(center, block(above: 0pt, below: 1.2em, text(size: 10pt)[Fonte: Elaborado pelo autor no software R com dados simulados para fins ilustrativos (2025).]))
+```
+::: {.content-visible unless-format="typst"}
+*Fonte: Elaborado pelo autor no software R com dados simulados para fins ilustrativos (2025).*
+:::
+
+#### Análises complementares espaciais e temporais
+
+A interpretação dos aglomerados identificados na varredura será aprofundada por três procedimentos complementares [@auchincloss2012]. No plano espacial, os indicadores municipais serão mapeados em ambiente de Sistema de Informações Geográficas (QGIS, GeoDa e pacotes espaciais do software R). Como diversos municípios brasileiros abrigam contingentes indígenas numericamente reduzidos, situação em que pequenas variações absolutas provocam flutuações extremas nas taxas brutas, as estimativas passarão por suavização bayesiana empírica antes da avaliação da autocorrelação espacial pelos índices global e local de Moran [@anselin1995; @clayton1987].
+
+Pelo estimador Bayesiano Empírico, a taxa suavizada $\hat{\theta}_i$ do município $i$ combina a taxa bruta observada $r_i = V_i / P_i$ com a média de referência $\hat{m}$ (global ou da vizinhança local), segundo as expressões (@eq-bayes e @eq-bayes-peso):
+
+$$
+\hat{\theta}_i = w_i r_i + (1 - w_i) \hat{m}
+$$ {#eq-bayes}
+
+$$
+w_i = \frac{\hat{\sigma}^2}{\hat{\sigma}^2 + \frac{\hat{m}}{P_i}}
+$$ {#eq-bayes-peso}
+
+em que $w_i \in [0, 1]$ é o peso de retração (*shrinkage*), $\hat{\sigma}^2$ representa a variância prévia estimada entre as taxas municipais e $P_i$ é a população indígena sob risco no município $i$, de modo que municípios com pequeno denominador populacional ($P_i$ reduzido) recebem maior suavização em direção a $\hat{m}$.
+
+Em seguida, o grau de dependência espacial global das taxas suavizadas será quantificado pelo Índice Global de Moran ($I$), conforme a @eq-moran-global:
+
+$$
+I = \frac{n}{\sum_{i=1}^{n} \sum_{j=1}^{n} w_{ij}} \cdot \frac{\sum_{i=1}^{n} \sum_{j=1}^{n} w_{ij} (z_i - \bar{z})(z_j - \bar{z})}{\sum_{i=1}^{n} (z_i - \bar{z})^2}
+$$ {#eq-moran-global}
+
+em que $n$ é o número de municípios analisados, $z_i$ e $z_j$ são as coberturas suavizadas nos municípios $i$ e $j$, $\bar{z}$ é a média geral e $w_{ij}$ é o elemento da matriz de pesos espaciais $W$. O desdobramento local para identificação de regimes espaciais (Alto-Alto, Baixo-Baixo, Alto-Baixo e Baixo-Alto) será obtido pelo Índice Local de Moran — LISA ($I_i$), definido na @eq-moran-local:
+
+$$
+I_i = \frac{(z_i - \bar{z})}{s^2} \sum_{j=1}^{n} w_{ij} (z_j - \bar{z})
+$$ {#eq-moran-local}
+
+onde $s^2 = \frac{1}{n} \sum_{i=1}^{n} (z_i - \bar{z})^2$ corresponde à variância amostral das taxas suavizadas, cuja espacialização em clusters locais (*Alto-Alto*, *Baixo-Baixo*, *Baixo-Alto* e *Alto-Baixo*) é exemplificada na @fig-lisa-moran.
+
+![Representação ilustrativa dos regimes de autocorrelação espacial local (LISA — Índice Local de Moran) após suavização bayesiana empírica.](figuras/mapa_lisa_moran.png){#fig-lisa-moran width="78%" fig-align="center"}
+
+```{=typst}
+#align(center, block(above: 0pt, below: 1.2em, text(size: 10pt)[Fonte: Elaborado pelo autor no software R com dados simulados para fins ilustrativos (2025).]))
+```
+::: {.content-visible unless-format="typst"}
+*Fonte: Elaborado pelo autor no software R com dados simulados para fins ilustrativos (2025).*
+:::
+
+Na dimensão temporal, a evolução das séries anuais entre 2020 e 2025 será modelada por regressão segmentada (Joinpoint) ou por regressão linear generalizada de Prais-Winsten, conforme o padrão de autocorrelação serial dos resíduos e a disponibilidade de pontos em cada estrato analisado. O modelo log-linear com correção autorregressiva de primeira ordem de Prais-Winsten é especificado pela @eq-prais-winsten:
+
+$$
+\ln(Y_t) = \beta_0 + \beta_1 t + \varepsilon_t, \qquad \varepsilon_t = \rho \varepsilon_{t-1} + u_t
+$$ {#eq-prais-winsten}
+
+em que $Y_t$ representa a cobertura vacinal no ano $t$, $\beta_0$ é o intercepto, $\beta_1$ é o coeficiente de inclinação temporal, $\rho$ é o coeficiente de autocorrelação serial de primeira ordem e $u_t$ corresponde ao ruído branco independente.
+
+A partir da estimativa $\hat{\beta}_1$ (e de seu erro-padrão $EP_{\hat{\beta}_1}$), estimam-se a variação percentual anual (*Annual Percentage Change* — $\text{APC}$), seus limites do intervalo de confiança de 95% ($\text{IC}_{95\%}$) e, nos modelos segmentados com $K$ segmentos de comprimento $d_k$, a variação percentual média anual (*Average Annual Percentage Change* — $\text{AAPC}$), adotando-se nível de significância de 5% [@antunes2015; @kim2000], segundo as expressões (@eq-apc, @eq-apc-ic e @eq-aapc):
+
+$$
+\text{APC} = \left( e^{\hat{\beta}_1} - 1 \right) \times 100
+$$ {#eq-apc}
+
+$$
+\text{IC}_{95\%}(\text{APC}) = \left( e^{\hat{\beta}_1 \pm t_{0,975;\, gl} \cdot EP_{\hat{\beta}_1}} - 1 \right) \times 100
+$$ {#eq-apc-ic}
+
+$$
+\text{AAPC} = \left( \exp\left( \frac{\sum_{k=1}^{K} d_k \hat{\beta}_{1,k}}{\sum_{k=1}^{K} d_k} \right) - 1 \right) \times 100
+$$ {#eq-aapc}
+
+# REFERÊNCIAS {.unnumbered}
+
+```{=typst}
+#set par(
+  justify: false,
+  first-line-indent: 0cm,
+  hanging-indent: 0cm,
+  leading: 0.55em,
+  spacing: 1.2em,
+)
+```
+::: {#refs}
+:::
